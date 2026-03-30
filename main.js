@@ -60,4 +60,5 @@ const result = await index.query({
     includeMetadata: true
 })
 
+// result
 console.log(JSON.stringify(result))
